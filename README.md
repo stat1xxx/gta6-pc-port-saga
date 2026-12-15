@@ -4,7 +4,7 @@ A sourced timeline of the unofficial GTA 6 PC port race: leaked builds, AI-writt
 
 Companion repo for this post by [@0x_stat1x](https://x.com/0x_stat1x/status/2132185048245817586).
 
-> **Status (Dec 13, 2026):** Rockstar has not announced or dated a PC version. Everything below about arrests and damages is *reported* or *claimed*, not confirmed by police or courts.
+> **Status (Dec 15, 2026):** Rockstar has not announced or dated a PC version. Everything below about arrests and damages is *reported* or *claimed*, not confirmed by police or courts.
 
 ---
 
@@ -34,6 +34,28 @@ Companion repo for this post by [@0x_stat1x](https://x.com/0x_stat1x/status/2132
 | **Dec 1** | Second wave: **VIctory** and thousands of forks go down. Reported total climbs to **~7,855 repos**. Filings reference work done ahead of Take-Two's "commercial release." |
 | **Dec 3** | **Leonida Legacy** (a separate project) shuts down. Founder *Orkan* says he used a Claude Opus 5.5 exploit for near-unlimited tokens (since patched) and that a company holds him liable for **$600,000+**. Admins claim he was arrested; this is not independently confirmed. |
 | **Dec 13** | Still no PC date from Rockstar. |
+
+---
+
+## The AI side
+
+| When | Event |
+|---|---|
+| **Late Oct 2026** | Users report Claude refusing to help with game cloning, decompiling and reverse-engineering. No official statement from Anthropic at first. |
+| **Dec 2026** | Port devs reportedly move to local models on their own hardware, out of reach of both GitHub takedowns and cloud AI restrictions. |
+| **Sep 2026** | Precedent: a developer used GPT-6 Astra to fix Age of Empires IV on Apple Silicon, going from ~8 FPS to 70–150 FPS. |
+| **Dec 2026** | OpenAI ships GPT-6.3 Astra, which tops code-migration benchmarks. No confirmed GTA 6 work with it yet. |
+
+---
+
+## GTA 6 on Mac
+
+| Build | Approach | Reported status |
+|---|---|---|
+| VIctory for macOS / Halfwave | Translation layers (Rosetta 2, CrossOver, D3DMetal) | Loads into the world, ~3–5 FPS on M4 Pro, ~2 FPS while driving a boat |
+| JB's build | Native ARM64 + Metal decompilation of the Xbox build | Boots to loading screens on a base M5. No gameplay shown |
+
+**Bottom line:** GTA 6 runs on Apple Silicon, but nobody has shown it playable yet. The gap between ~5 FPS and playable is exactly the kind of code-migration work models like Astra are being pointed at.
 
 ---
 

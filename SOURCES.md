@@ -23,3 +23,17 @@
 - [GadgetReview — no confirmation from law enforcement](https://www.gadgetreview.com/gta-6-pc-port-developer-reportedly-arrested-over-alleged-600000-claude-ai-exploit)
 - [Insider Gaming — arrest alleged on Dec 3](https://insider-gaming.com/gta-6-pc-port-dev-allegedly-arrested-600000-case/)
 - [tbreak — Orkan's statement](https://tbreak.com/gta-6-pc-port-leonida-legacy-shutting-down/)
+
+## Claude restrictions and the move to local AI
+- [Tom's Hardware — Claude blocks game cloning and reverse-engineering](https://tomshardware.com/tech-industry/artificial-intelligence/anthropics-ai-model-is-now-blocking-attempts-at-video-game-recreation-and-cloning-users-also-claim-non-malicious-generic-reverse-engineering-tasks-are-blocked)
+- [PCWorld — Claude won't reverse-engineer games anymore](https://pcworld.com/article/3274819/claude-wont-reverse-engineer-games-for-you-anymore.html)
+- [AIBase — port devs shift to local AI](https://www.aibase.com/news/32585)
+
+## GTA 6 on Mac
+- [MacRumors — GTA VI (barely) running on Apple Silicon](https://macrumors.com/2026/11/27/gta-vi-on-apple-silicon-macs)
+- [iThinkDiff — runs on Mac, not fast enough to play](https://www.ithinkdiff.com/gta-6-on-mac-community-ports-fps/)
+- [TweakTown — native ARM64/Metal boot on a base M5](https://www.tweaktown.com/news/114969/gta-6-is-now-booting-on-a-base-m5-mac-thanks-to-the-leaked-xbox-build/index.html)
+
+## GPT-6 Astra
+- [KOCPC — Astra takes Age of Empires IV on Mac from 8 to 70–150 FPS](https://en.kocpc.com.tw/?p=25229)
+- [Wccftech — GPT-6.3 Astra release](https://wccftech.com/openais-gpt-6-3-astra-helps-build-stunning-cyberpunk-2077-like-game-demo-in-just-12-hours-using-unreal-engine-5/)
